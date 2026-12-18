@@ -1,6 +1,6 @@
 # Mergatron preferences for hackingmaterials/matminer_examples
 
-Made by `setup.sh` in mergatron at commit `d9c4f45`.
+Made by `setup.sh` in mergatron at commit `670c3d7`.
 
 Keep this file in the repository's `.github/`, with the other mergatron
 files. When mergatron changes, it makes new files from these
@@ -33,7 +33,6 @@ autofix-retries = 0
 scan = on
 scan-cron = 0 17 1 * *
 max-issues = 3
-annoyance = cron
 edit-github = no
 ```
 
@@ -46,6 +45,7 @@ over these doesn't remove the ones an update no longer makes, so
 - `mergatron_rules.md`
 - `mergatron.conf`
 - `mergatron_lib.sh`
+- `mergatron_git.sh`
 - `mergatron_comment.sh`
 - `mergatron_label.sh`
 - `workflows/mergatron.yml`
@@ -99,7 +99,7 @@ over.
 - `mergatron.conf`: `max_changed_lines = 0`, `autofix_max_changed_lines = 1000`, `docs_paths = *.ipynb` (custom guidance; agent wording, confirmed): notebook JSON diffs are long, and notebook-only fixes need no test file.
 - `mergatron_rules.md`, Maintainers: "Additional escalation: @ardunn. Tag both @computron and @ardunn on every escalation. Escalate in almost no circumstances (see "Notebook PRs")." (maintainers answer; agent wording, confirmed)
 - `mergatron_rules.md`, Domain risk areas: "None. This is a repo of example notebooks, not a software package." (custom guidance; agent wording, confirmed)
-- `mergatron_rules.md`, new "## Notebook PRs" section before "When a maintainer tags you" (answer 0 and custom guidance; quotes the custom guidance, rest agent wording, confirmed):
+- `mergatron_rules.md`, new "## Notebook PRs" section before "Commands and actions" (was "When a maintainer tags you" before mergatron renamed it) (answer 0 and custom guidance; quotes the custom guidance, rest agent wording, confirmed):
   ```markdown
   This section overrides rules 1 and 4 below, except protected files and
   security problems, which still escalate.
@@ -134,4 +134,3 @@ over.
   Report nothing else. Never make things up, and never report small or
   unimportant improvements. Opening no issues is the expected result.
   ```
-
